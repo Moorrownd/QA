@@ -1,0 +1,70 @@
+{
+  "valid_product": {
+    "category_id": 5,
+    "title": "Тестовый товар 52",
+    "alias": "testovyy-tovar",
+    "content": "Описание тестового товара",
+    "price": 1000,
+    "old_price": 1200,
+    "status": 1,
+    "keywords": "тест, товар",
+    "description": "Описание для SEO",
+    "hit": 1
+  },
+  "boundary_products": [
+    {
+      "category_id": 1,
+      "title": "Минимальный тест",
+      "alias": "boundary-min",
+      "content": "min",
+      "price": 0,
+      "old_price": 0,
+      "status": 0,
+      "keywords": "",
+      "description": "",
+      "hit": 0
+    },
+    {
+      "category_id": 15,
+      "title": "Максимальный тест",
+      "alias": "boundary-max",
+      "content": "max",
+      "price": 9999999,
+      "old_price": 9999999,
+      "status": 1,
+      "keywords": "максимум",
+      "description": "максимальные",
+      "hit": 1
+    }
+  ],
+  "invalid_products": [
+    {
+      "category_id": 16,
+      "title": "",
+      "alias": "invalid",
+      "content": "",
+      "price": -100,
+      "old_price": -100,
+      "status": 3,
+      "keywords": "",
+      "description": "",
+      "hit": 2
+    }
+  ],
+  "missing_fields": [
+    { "category_id": 5, "alias": "no-title", "content": "ct", "price": 100, "old_price": 120, "status": 1, "keywords": "", "description": "", "hit": 0 },
+    { "category_id": 5, "title": "No price", "alias": "no-price", "content": "ct", "old_price": 120, "status": 1, "keywords": "", "description": "", "hit": 0 }
+  ],
+  "duplicate_alias": {
+    "category_id": 5,
+    "title": "Dup alias",
+    "alias": "dup-alias",
+    "content": "ct",
+    "price": 200,
+    "old_price": 250,
+    "status": 1,
+    "keywords": "",
+    "description": "",
+    "hit": 0
+  }
+}

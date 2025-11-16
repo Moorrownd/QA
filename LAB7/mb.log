@@ -1,0 +1,5 @@
+{"level":"info","message":"[mb:2525] mountebank v2.9.1 now taking orders - point your browser to http://localhost:2525/ for help","timestamp":"2025-10-20T11:05:14.837Z"}
+{"level":"info","message":"[mb:2525] PUT /imposters","timestamp":"2025-10-20T11:05:14.894Z"}
+{"level":"info","message":"[http:4545] Open for business...","timestamp":"2025-10-20T11:05:14.901Z"}
+{"level":"info","message":"[http:4545] ::1:56081 => GET /exchange?currency=USD","timestamp":"2025-10-20T11:09:49.785Z"}
+{"level":"info","message":"[http:4545] ::1:56084 => GET /exchange?currency=EUR","timestamp":"2025-10-20T11:09:56.080Z"}
